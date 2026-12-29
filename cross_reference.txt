@@ -1,0 +1,241 @@
+1: 9, 19, 137
+13: 25, 35, 117
+1579: 1, 19, 122
+1580: 122
+1783: 21, 100
+1918: 32, 35
+1939: 35
+1940: 35
+1989: 49, 104
+2002–2012: 112, 137
+2020: 114, 137
+4: 7, 117, 128
+5: 35
+7: 17, 40
+a: 7, 25, 27
+abiejų: 12, 21
+academia: 42, 122
+adomas: 5, 28
+akademija: 9, 42, 65, 122
+akademinis: 9, 88
+ansamblio: 128, 133
+ansamblis: 89, 90, 93, 98
+ansamblyje: 7, 117
+apygardos: 28, 30
+asociacijos: 9
+astronomijos: 74, 128, 132, 133
+atskiras: 100
+atskirą: 30
+augusto: 122
+aukštų: 125, 128
+aulos: 122
+balandžio: 19, 137
+baltijos: 9
+barokinės: 122
+batoras: 17, 19
+batoro: 1, 46
+bei: 30, 35, 102, 122
+bendrijų: 102, 142
+bet: 5, 28, 30
+biblioteka: 13, 76
+bibliotekos: 34, 117, 125, 127, 128
+buvo: 25, 28, 37, 100, 122, 128, 137
+caro: 25, 30
+centras: 34, 59, 78, 79, 81, 83, 87, 102
+choras: 88, 94, 95
+d: 9, 13, 17, 19, 25, 35, 137
+dalis: 35, 122, 133
+dalyje: 128
+dar: 30, 122, 133
+darbo: 37
+didysis: 19, 117, 119
+didžiojo: 1, 17, 122
+draugijos: 42, 122
+draugystės: 37
+edukacinės: 30, 133
+et: 42, 122
+europos: 5, 9
+fakultetai: 35, 53
+fakultetas: 21, 54, 55, 56, 57, 58, 60, 61, 62, 63, 64, 67, 99, 100, 128
+fakultete: 102, 104
+fakultetų: 35, 140, 142
+fasadas: 122, 128
+filologijos: 56, 100, 125
+fizikos: 58, 74, 142
+frankas: 5
+gruodžio: 35
+imperatoriškasis: 28, 45
+informacijos: 3, 34
+informatikos: 63, 72
+institutas: 66, 70, 71, 72, 73, 74, 86
+ir: 1, 5, 7, 9, 12, 13, 16, 17, 19, 21, 25, 28, 30, 34, 35, 37, 42, 53, 54, 55, 63, 66, 72, 74, 79, 81, 83, 89, 100, 102, 117, 122, 125, 128, 133, 142
+istorijos: 60, 99, 100, 102, 104, 128
+istorikas: 5, 137
+iš: 30, 35, 117, 133
+jesu: 42, 122
+jo: 5, 128
+jonų: 16, 122
+jos: 25, 140
+jėzaus: 42, 122
+jėzuitų: 1, 13
+jų: 117, 142
+k: 125, 128
+kaita: 39, 40
+kancleris: 17, 19
+kapsuko: 37, 48
+kartą: 5, 35
+katedros: 102
+kazimiero: 117, 124
+kiemas: 16, 119, 122, 124, 127, 128, 130
+kiemeliai: 115, 116
+kiemelio: 122, 125
+kiemo: 122, 128
+kiemą: 122, 125
+kitų: 30, 142
+klemensas: 108, 109
+kolegiją: 13
+komisijos: 30, 133
+komunikacijos: 34, 62
+korpuse: 125, 128
+korpuso: 122, 128
+kultūros: 5, 30, 87, 102
+kunigaikštystės: 21, 43
+kunigaikščio: 1, 17
+kuris: 35, 133
+ldk: 17, 19
+lenkijos: 19, 25
+lenkų: 30, 35
+lenta: 122, 125, 128, 133
+liepos: 13, 17
+lietuvių: 30, 35
+lietuvos: 1, 5, 13, 17, 19, 21, 25, 35, 37, 43, 102, 121, 128
+lot: 1, 42, 122
+lt: 3
+m: 1, 9, 13, 16, 17, 19, 21, 24, 25, 28, 32, 35, 37, 42, 43, 44, 45, 46, 47, 48, 100, 104, 108, 109, 110, 111, 112, 113, 114, 122, 125, 128, 133, 137
+matematikos: 35, 63, 72
+medicinos: 21, 35, 64
+metais: 13, 122, 128
+metu: 9, 102
+metų: 19, 37, 133
+mišrus: 88, 95
+mokslinių: 102, 142
+mokslų: 21, 35, 59, 66, 73
+mokykla: 21, 28, 43, 44, 68, 100
+mokyklas: 28
+mokėsi: 5, 35
+motiejaus: 117, 124
+naujosios: 102, 122
+ne: 5, 28, 30
+nepriklausomybę: 35, 37
+nuo: 9, 30, 49, 114, 137
+o: 9, 37
+observatorija: 21, 132, 133
+observatorijos: 117, 128, 130
+organizacijų: 142
+orkestras: 91, 96
+pabaigoje: 25, 35
+padaliniai: 53, 75, 102
+padalinys: 9, 100
+pagrindinis: 116, 136
+paminklinė: 122, 125, 128, 133
+pareigas: 137
+pastatas: 122, 125, 128
+pat: 102, 122
+pavadinimų: 39, 40
+pervadintas: 21, 37
+petrauskas: 113, 137
+petro: 117, 122
+pietiniame: 122, 128
+piliastrų: 122, 128
+pirmą: 13, 35
+po: 1, 25, 32
+poetui: 125, 128
+pradžioje: 25, 27
+prieš: 13, 24
+priklauso: 9, 125
+privilegija: 17, 19
+privilegijos: 1, 19
+privilegiją: 17, 19, 21
+prof: 137
+raudonosios: 37
+reformos: 7, 133
+rektoriai: 135, 136
+rektoriaus: 122, 137
+rektorius: 24, 137
+respublika: 12, 37
+respublikos: 21, 128
+rimvydas: 113, 137
+rusijos: 12, 25, 30
+rytų: 5, 7
+rūmai: 52, 121
+sarbievijaus: 117, 124, 128
+sausio: 9
+seniausias: 1, 117, 128
+seniausių: 5, 128
+skargos: 117, 122
+societatis: 42, 122
+sparnas: 125, 128
+sparno: 125, 133
+statutą: 30, 35
+steponas: 17, 19
+stepono: 1, 46
+stovi: 122, 125
+straipsnis: 116, 136
+studentai: 25, 35, 139, 142
+studentų: 35, 84, 104, 122, 140
+su: 30, 122, 125, 128, 133, 142
+tai: 19, 30, 133
+taip: 102, 122
+tapo: 25, 28
+tarptautinių: 9, 66, 142
+tautų: 12, 21, 37
+tačiau: 17, 19, 25
+teatro: 92, 97, 122, 142
+teisės: 21, 35, 67
+tik: 5, 7, 28, 30, 100
+trijų: 125, 128
+trupė: 92, 97
+turi: 125, 133
+turėjo: 17, 30, 35
+tyrimų: 102
+universitas: 1, 42, 122
+universitetai: 7, 17
+universitetas: 1, 5, 9, 21, 25, 28, 30, 37, 42, 45, 46, 47, 48, 49, 122
+universitete: 5, 7, 21, 35
+universiteto: 7, 13, 16, 24, 30, 34, 35, 40, 52, 100, 115, 116, 117, 121, 122, 128, 133, 136, 137, 142
+universitetu“: 37
+universitetą: 9, 13, 19, 35
+universitetų: 9
+vakarinio: 125, 133
+valstybinis: 47, 48
+valstybės: 30, 35
+veikia: 102
+verslo: 55, 68
+vilnensis: 1, 42
+vilniaus: 1, 7, 9, 13, 16, 21, 28, 30, 34, 35, 37, 42, 44, 45, 46, 47, 48, 49, 52, 100, 116, 122, 128, 136, 137, 142
+vilniuje: 1, 25
+vilnių: 13, 35
+vinco: 37, 48, 125
+virš: 125
+vu: 1, 3, 7, 9, 133, 140
+vyriausioji: 43, 44
+vėliau: 13, 37
+vėliavos: 37
+www: 3
+xiii: 13, 19
+xix: 25, 27, 100
+yra: 9, 117, 122, 125, 128, 133, 140, 142
+Čia: 128, 133
+į: 9, 13, 19, 35, 122, 125, 133, 140
+įkurtas: 7, 9, 100, 122
+įkurti: 7, 25
+įsteigtas: 21
+Šiaulių: 9, 65
+Šiuo: 9, 102
+Šv: 16, 122
+ši: 17, 19
+šiaurinio: 122, 128
+švietimo: 28, 30, 133
+žemiau: 133
+–: 1, 9, 21, 28, 30, 37, 49, 100, 108, 109, 110, 111, 112, 113, 114, 116, 117, 122, 128, 133, 136, 142
+„vilniaus: 37
