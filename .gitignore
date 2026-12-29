@@ -1,0 +1,29 @@
+# Kompiliavimo failai
+build/
+*.exe
+*.obj
+*.o
+*.out
+*.d
+
+# IDE ir editorių failai
+.vscode/
+.idea/
+*.cbp
+*.depend
+*.layout
+*.swp
+*.bak
+
+# Sugeneruoti rezultatų failai
+zodziai.txt
+cross_reference.txt
+urls.txt
+rezultatai.txt
+
+# Doxygen LaTeX (HTML reikia kelti, LaTeX – ne)
+docs/latex/
+
+# Laikini failai
+*.tmp
+*.log
