@@ -1,4 +1,4 @@
-# Teksto analizė naudojant asociatyvius konteinerius (v1.0)
+# Teksto analizė naudojant asociatyvius konteinerius
 
 ## Aprašymas
 
@@ -51,20 +51,6 @@ TekstoAnalize/
 
 ## Kompiliavimas ir paleidimas
 
-### Per CMake (terminalas)
-```cmd
-cmake -B build -G "MinGW Makefiles"
-cmake --build build
-build\programa.exe
-```
-
-### Per g++ (terminalas)
-```cmd
-set PATH=%PATH%;C:\Program Files\CodeBlocks\MinGW\bin
-g++ -std=c++17 main.cpp TekstoAnalize.cpp -I. -o programa.exe
-programa.exe
-```
-
 ### Programos paleidimas per cmd
 ```cmd
 cd C:\Users\USER\Desktop\Objektinis\TekstoAnalize
@@ -94,7 +80,8 @@ testai.exe
 
 ### Testų rezultatai
 
-![Unit testų rezultatai](images/unit_tests.png)
+<img width="434" height="284" alt="Screenshot 2026-12-30 153200" src="https://github.com/user-attachments/assets/7b7b70f2-8f92-495b-8c43-510e3ed830ea" />
+
 
 Paleidus testus gaunama: `15 PASS, 0 FAIL`.
 
@@ -106,7 +93,8 @@ check(kiekiai["vilnius"] == 999, "Zodzio 'vilnius' kiekis");
 ```
 Paleidus testus gaunama: `14 PASS, 1 FAIL`.
 
-![Sugadinto testo rezultatas](images/unit_tests_fail.png)
+<img width="431" height="274" alt="Screenshot 2026-12-30 153210" src="https://github.com/user-attachments/assets/fa035327-cca3-4da3-b933-6d620515dd88" />
+
 
 Tai įrodo, kad testų sistema realiai reaguoja į klaidas ir gali aptikti neteisingą logiką.
 
@@ -137,8 +125,6 @@ cd C:\Users\USER\Desktop\Objektinis\TekstoAnalize
 "C:\Program Files\doxygen\bin\doxygen.exe" Doxyfile
 ```
 
-![Doxygen dokumentacija](images/doxygen.png)
-
 ## Naudojami konteineriai ir jų pagrindimas
 
 | Konteineris | Paskirtis | Kodėl pasirinktas |
@@ -156,10 +142,5 @@ cd C:\Users\USER\Desktop\Objektinis\TekstoAnalize
 - **Teksto failas:** Vikipedijos straipsnis apie Vilniaus universitetą (≥1000 žodžių) + papildomi URL adresai
 - **Testuojama:** 15 unit testų
 
-## Versijų istorija
-
-- **v1.0:** Sukurta teksto analizės programa su asociatyviais konteineriais (`map`, `set`), cross-reference lentele, URL paieška (`std::regex`), unit testais (`15 PASS`), Doxygen dokumentacija, CMake ir README.
-
----
 
 *Projekto autorius: Nikita Bolzan*
